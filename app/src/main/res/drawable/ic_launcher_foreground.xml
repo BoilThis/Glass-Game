@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer architectural glass diamond (within 66dp safe zone: 21..87) -->
+    <path
+        android:fillColor="#FF1A5D6E"
+        android:pathData="M54,22 L84,54 L54,86 L24,54 Z" />
+    <!-- Upper-left specular glass facet -->
+    <path
+        android:fillColor="#FF7EE5E8"
+        android:pathData="M54,22 L54,54 L24,54 Z" />
+    <!-- Upper-right cool glass facet -->
+    <path
+        android:fillColor="#FF3A97A8"
+        android:pathData="M54,22 L84,54 L54,54 Z" />
+    <!-- Lower-right deep teal facet -->
+    <path
+        android:fillColor="#FF144857"
+        android:pathData="M54,54 L84,54 L54,86 Z" />
+    <!-- Lower-left water-lit facet -->
+    <path
+        android:fillColor="#FF247587"
+        android:pathData="M24,54 L54,54 L54,86 Z" />
+    <!-- Sharp specular fracture crack lines -->
+    <path
+        android:fillColor="#FFE8FFFF"
+        android:pathData="M54,22 L56,51 L84,54 L56,56 L54,86 L52,56 L24,54 L52,51 Z" />
+    <!-- Champagne-gold medical vault core -->
+    <path
+        android:fillColor="#FFE2C285"
+        android:pathData="M54,43 L65,54 L54,65 L43,54 Z" />
+    <!-- Inner dark reticle aperture -->
+    <path
+        android:fillColor="#FF081F28"
+        android:pathData="M54,48 L60,54 L54,60 L48,54 Z" />
+</vector>

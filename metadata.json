@@ -1,0 +1,6 @@
+{
+  "name": "Glass Estate",
+  "description": "A first-person shooter set inside subterranean glass mansions with realistic glass fracture, rising floodwater, and tactical drone combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
